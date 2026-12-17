@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:02:40+00:00",
+ "generated_at": "2026-12-17T18:01:59+00:00",
  "synthetic": false,
  "assets": [
   {
@@ -11,37 +11,34 @@
    "kind": "ETF",
    "ticker_status": "à vérifier",
    "metrics": {
-    "history_years": 2.7,
-    "cagr": 0.12091023689732783,
-    "vol": 0.1443869785226906,
+    "history_years": 2.71,
+    "cagr": 0.13297222121345698,
+    "vol": 0.14536143388053482,
     "max_dd": -0.21588303879578663,
-    "sharpe": 0.6988873784173664,
-    "sortino": 0.8167706697770353,
-    "ret_1m": -0.025107563725320192,
-    "ret_1y": 0.12288063406401495,
-    "dd_now": -0.06262932703075963,
-    "last_price": 6.795000076293945,
-    "last_date": "2026-12-16"
+    "sharpe": 0.7771815274352831,
+    "sortino": 0.914400754807445,
+    "ret_1m": 0.004306044176187296,
+    "ret_1y": 0.15458235205297965,
+    "dd_now": -0.03476339529892114,
+    "last_price": 6.997000217437744,
+    "last_date": "2026-12-17"
    },
    "scores": {
     "quality": 69,
-    "valuation_proxy": 63,
-    "risk": 49,
-    "potential": 61,
-    "confidence": 70
+    "valuation_proxy": 57,
+    "risk": 39,
+    "potential": 65,
+    "confidence": 19
    },
    "cost_score": 80,
    "index_group": "MSCI World",
-   "index_proxy": "CW8.PA",
-   "tracking_diff_vs_ref": {
-    "years": 2.7,
-    "ann_diff": 0.0015976942312587727
-   },
+   "index_proxy": "WPEA.PA",
+   "tracking_diff_vs_ref": null,
    "preferred": true,
-   "recommendation": "ACHETER PROGRESSIVEMENT",
+   "recommendation": "ATTENDRE",
    "why": [
-    "Bon rapport rendement/risque et en retrait du plus haut.",
-    "Notes calculées sur l'historique de Amundi MSCI World (CW8) (15.0 ans), même indice."
+    "Historique insuffisant : pas de recommandation fiable.",
+    "Notes calculées sur l'historique de iShares MSCI World Swap PEA (2.71 ans), même indice."
    ]
   },
   {
@@ -54,75 +51,36 @@
    "ticker_status": "à vérifier",
    "metrics": {
     "history_years": 1.79,
-    "cagr": 0.10908479096543333,
-    "vol": 0.14859713287353407,
+    "cagr": 0.12684065343687045,
+    "vol": 0.14994760350122777,
     "max_dd": -0.16899995803833012,
-    "sharpe": 0.5995054496862354,
-    "sortino": 0.7545858186228072,
-    "ret_1m": -0.025437470284592645,
-    "ret_1y": 0.11512788411778674,
-    "dd_now": -0.06279220019849141,
-    "last_price": 6.014999866485596,
-    "last_date": "2026-12-16"
+    "sharpe": 0.7125199132375306,
+    "sortino": 0.9049854757714912,
+    "ret_1m": 0.0032414879544906405,
+    "ret_1y": 0.146084064245265,
+    "dd_now": -0.035525110029910434,
+    "last_price": 6.190000057220459,
+    "last_date": "2026-12-17"
    },
    "scores": {
     "quality": 69,
-    "valuation_proxy": 63,
-    "risk": 49,
-    "potential": 61,
-    "confidence": 70
+    "valuation_proxy": 57,
+    "risk": 39,
+    "potential": 65,
+    "confidence": 19
    },
    "cost_score": 80,
    "index_group": "MSCI World",
-   "index_proxy": "CW8.PA",
+   "index_proxy": "WPEA.PA",
    "tracking_diff_vs_ref": {
     "years": 1.79,
-    "ann_diff": -0.0010330134177649608
+    "ann_diff": -0.0038047959300391287
    },
    "preferred": false,
-   "recommendation": "ACHETER PROGRESSIVEMENT",
+   "recommendation": "ATTENDRE",
    "why": [
-    "Bon rapport rendement/risque et en retrait du plus haut.",
-    "Notes calculées sur l'historique de Amundi MSCI World (CW8) (15.0 ans), même indice."
-   ]
-  },
-  {
-   "name": "Amundi MSCI World (CW8)",
-   "isin": "LU1681043599",
-   "ticker": "CW8.PA",
-   "ter": 0.0038,
-   "wrapper": "PEA",
-   "kind": "ETF",
-   "ticker_status": "à vérifier",
-   "metrics": {
-    "history_years": 15.0,
-    "cagr": 0.1275310320325822,
-    "vol": 0.14346489072248958,
-    "max_dd": -0.3361626763417742,
-    "sharpe": 0.7495285535788975,
-    "sortino": 0.9332511883932686,
-    "ret_1m": -0.024955153410830766,
-    "ret_1y": 0.11403304170971085,
-    "dd_now": -0.06301787330852338,
-    "last_price": 673.989990234375,
-    "last_date": "2026-12-16"
-   },
-   "scores": {
-    "quality": 69,
-    "valuation_proxy": 63,
-    "risk": 49,
-    "potential": 61,
-    "confidence": 70
-   },
-   "cost_score": 62,
-   "index_group": "MSCI World",
-   "index_proxy": "CW8.PA",
-   "tracking_diff_vs_ref": null,
-   "preferred": false,
-   "recommendation": "ACHETER PROGRESSIVEMENT",
-   "why": [
-    "Bon rapport rendement/risque et en retrait du plus haut.",
-    "Notes calculées sur l'historique de Amundi MSCI World (CW8) (15.0 ans), même indice."
+    "Historique insuffisant : pas de recommandation fiable.",
+    "Notes calculées sur l'historique de iShares MSCI World Swap PEA (2.71 ans), même indice."
    ]
   }
  ],
@@ -130,115 +88,110 @@
   {
    "name": "S&P 500",
    "ticker": "^GSPC",
-   "last": 6935.56982421875,
-   "date": "2026-12-16",
-   "ret_1m": -0.06485730364833486,
-   "ret_1y": 0.01746642529497411,
-   "dd_now": -0.11297713775455687,
-   "vol": 0.1671605766537835
+   "last": 7177.919921875,
+   "date": "2026-12-17",
+   "ret_1m": -0.022152333420140002,
+   "ret_1y": 0.05553613674569524,
+   "dd_now": -0.08198183632483991,
+   "vol": 0.16731398142639003
   },
   {
    "name": "CAC 40",
    "ticker": "^FCHI",
-   "last": 8012.9501953125,
-   "date": "2026-12-16",
-   "ret_1m": -0.024806563074824428,
-   "ret_1y": -0.016982362433124232,
-   "dd_now": -0.08171872613090214,
-   "vol": 0.18115676952868223
+   "last": 8074.4501953125,
+   "date": "2026-12-17",
+   "ret_1m": -0.00888442279001822,
+   "ret_1y": -0.0057405772780355635,
+   "dd_now": -0.07467084776320843,
+   "vol": 0.18116655681467997
   },
   {
    "name": "Nasdaq 100",
    "ticker": "^NDX",
-   "last": 26011.826171875,
-   "date": "2026-12-16",
-   "ret_1m": -0.04358266221738394,
-   "ret_1y": 0.03768087463405112,
-   "dd_now": -0.1669410053675725,
-   "vol": 0.20942936472696178
+   "last": 27293.9296875,
+   "date": "2026-12-17",
+   "ret_1m": 0.010819671822842158,
+   "ret_1y": 0.08598239129193086,
+   "dd_now": -0.12588014871399,
+   "vol": 0.20969637472735192
   },
   {
    "name": "DAX",
    "ticker": "^GDAXI",
-   "last": 24823.369140625,
-   "date": "2026-12-16",
-   "ret_1m": -0.04691812941495044,
-   "ret_1y": 0.03600826617797348,
-   "dd_now": -0.07278202562550506,
-   "vol": 0.18518823797623313
+   "last": 25175.509765625,
+   "date": "2026-12-17",
+   "ret_1m": -0.021787582943100237,
+   "ret_1y": 0.040331815352590006,
+   "dd_now": -0.059628649258349764,
+   "vol": 0.18521572506046058
   },
   {
    "name": "FTSE 100",
    "ticker": "^FTSE",
-   "last": 10496.6103515625,
-   "date": "2026-12-16",
-   "ret_1m": -0.018081556609452987,
-   "ret_1y": 0.07389895555777803,
-   "dd_now": -0.043867832174861454,
-   "vol": 0.1468419621595115
+   "last": 10596.25,
+   "date": "2026-12-17",
+   "ret_1m": 0.004269637941995752,
+   "ret_1y": 0.07709551021267114,
+   "dd_now": -0.03479169522483172,
+   "vol": 0.14685714460075455
   },
   {
    "name": "Nikkei 225",
    "ticker": "^N225",
-   "last": 58198.2109375,
-   "date": "2026-12-15",
-   "ret_1m": -0.04815223081484665,
-   "ret_1y": 0.18041252959203402,
-   "dd_now": -0.19578345510235895,
-   "vol": 0.21859683329058088
+   "last": 58033.109375,
+   "date": "2026-12-16",
+   "ret_1m": -0.027302296654520775,
+   "ret_1y": 0.17705982633219364,
+   "dd_now": -0.19806492399997755,
+   "vol": 0.21857133374588716
   },
   {
    "name": "Or (USD)",
    "ticker": "GC=F",
-   "last": 3642.699951171875,
-   "date": "2026-12-16",
-   "ret_1m": -0.05458085876670771,
-   "ret_1y": -0.15973893083170676,
-   "dd_now": -0.31507595929997967,
-   "vol": 0.1719139037188009
+   "last": 3728.60009765625,
+   "date": "2026-12-17",
+   "ret_1m": -0.03509131391467002,
+   "ret_1y": -0.13934855255817102,
+   "dd_now": -0.29892445733290873,
+   "vol": 0.1720400806628937
   },
   {
    "name": "Bitcoin (EUR)",
    "ticker": "BTC-EUR",
-   "last": 39970.03125,
-   "date": "2026-12-16",
-   "ret_1m": -0.27377298752068,
-   "ret_1y": -0.34477360034532756,
-   "dd_now": -0.6248289840385103,
-   "vol": 0.5478672697939136
+   "last": 43172.671875,
+   "date": "2026-12-17",
+   "ret_1m": -0.21713526947347161,
+   "ret_1y": -0.2966765525950801,
+   "dd_now": -0.5947680133696222,
+   "vol": 0.5478688861829516
   }
  ],
  "alerts": [
   {
    "level": "info",
-   "text": "S&P 500 est à -11.3% de son plus haut."
+   "text": "Nasdaq 100 est à -12.6% de son plus haut."
   },
   {
    "level": "info",
-   "text": "Nasdaq 100 est à -16.7% de son plus haut."
+   "text": "Nikkei 225 est à -19.8% de son plus haut."
   },
   {
    "level": "info",
-   "text": "Nikkei 225 est à -19.6% de son plus haut."
+   "text": "Or (USD) est à -29.9% de son plus haut."
   },
   {
    "level": "info",
-   "text": "Or (USD) est à -31.5% de son plus haut."
-  },
-  {
-   "level": "info",
-   "text": "Bitcoin (EUR) est à -62.5% de son plus haut."
+   "text": "Bitcoin (EUR) est à -59.5% de son plus haut."
   },
   {
    "level": "warn",
-   "text": "Bitcoin (EUR) : mouvement de -27.4% sur 1 mois."
+   "text": "Bitcoin (EUR) : mouvement de -21.7% sur 1 mois."
   }
  ],
  "correlation": {
   "WPEA.PA": {
    "WPEA.PA": 1.0,
    "DCAM.PA": 0.98,
-   "CW8.PA": 1.0,
    "^GSPC": 0.45,
    "^FCHI": 0.73,
    "^NDX": 0.44,
@@ -251,98 +204,78 @@
   "DCAM.PA": {
    "WPEA.PA": 0.98,
    "DCAM.PA": 1.0,
-   "CW8.PA": 0.98,
    "^GSPC": 0.47,
    "^FCHI": 0.73,
    "^NDX": 0.47,
-   "^GDAXI": 0.76,
+   "^GDAXI": 0.75,
    "^FTSE": 0.65,
    "^N225": 0.49,
    "GC=F": 0.08,
    "BTC-EUR": 0.23
   },
-  "CW8.PA": {
-   "WPEA.PA": 1.0,
-   "DCAM.PA": 0.98,
-   "CW8.PA": 1.0,
-   "^GSPC": 0.45,
-   "^FCHI": 0.72,
-   "^NDX": 0.44,
-   "^GDAXI": 0.76,
-   "^FTSE": 0.64,
-   "^N225": 0.49,
-   "GC=F": 0.08,
-   "BTC-EUR": 0.22
-  },
   "^GSPC": {
    "WPEA.PA": 0.45,
    "DCAM.PA": 0.47,
-   "CW8.PA": 0.45,
    "^GSPC": 1.0,
    "^FCHI": 0.34,
    "^NDX": 0.95,
    "^GDAXI": 0.37,
    "^FTSE": 0.25,
    "^N225": 0.14,
-   "GC=F": 0.2,
+   "GC=F": 0.19,
    "BTC-EUR": 0.45
   },
   "^FCHI": {
    "WPEA.PA": 0.73,
    "DCAM.PA": 0.73,
-   "CW8.PA": 0.72,
    "^GSPC": 0.34,
    "^FCHI": 1.0,
    "^NDX": 0.27,
    "^GDAXI": 0.86,
    "^FTSE": 0.77,
    "^N225": 0.41,
-   "GC=F": 0.15,
+   "GC=F": 0.16,
    "BTC-EUR": 0.13
   },
   "^NDX": {
    "WPEA.PA": 0.44,
    "DCAM.PA": 0.47,
-   "CW8.PA": 0.44,
    "^GSPC": 0.95,
    "^FCHI": 0.27,
    "^NDX": 1.0,
    "^GDAXI": 0.33,
-   "^FTSE": 0.16,
+   "^FTSE": 0.15,
    "^N225": 0.19,
-   "GC=F": 0.2,
+   "GC=F": 0.19,
    "BTC-EUR": 0.46
   },
   "^GDAXI": {
    "WPEA.PA": 0.76,
-   "DCAM.PA": 0.76,
-   "CW8.PA": 0.76,
+   "DCAM.PA": 0.75,
    "^GSPC": 0.37,
    "^FCHI": 0.86,
    "^NDX": 0.33,
    "^GDAXI": 1.0,
    "^FTSE": 0.75,
    "^N225": 0.44,
-   "GC=F": 0.21,
+   "GC=F": 0.22,
    "BTC-EUR": 0.2
   },
   "^FTSE": {
    "WPEA.PA": 0.64,
    "DCAM.PA": 0.65,
-   "CW8.PA": 0.64,
    "^GSPC": 0.25,
    "^FCHI": 0.77,
-   "^NDX": 0.16,
+   "^NDX": 0.15,
    "^GDAXI": 0.75,
    "^FTSE": 1.0,
    "^N225": 0.3,
-   "GC=F": 0.24,
+   "GC=F": 0.25,
    "BTC-EUR": 0.11
   },
   "^N225": {
    "WPEA.PA": 0.5,
    "DCAM.PA": 0.49,
-   "CW8.PA": 0.49,
    "^GSPC": 0.14,
    "^FCHI": 0.41,
    "^NDX": 0.19,
@@ -355,12 +288,11 @@
   "GC=F": {
    "WPEA.PA": 0.08,
    "DCAM.PA": 0.08,
-   "CW8.PA": 0.08,
-   "^GSPC": 0.2,
-   "^FCHI": 0.15,
-   "^NDX": 0.2,
-   "^GDAXI": 0.21,
-   "^FTSE": 0.24,
+   "^GSPC": 0.19,
+   "^FCHI": 0.16,
+   "^NDX": 0.19,
+   "^GDAXI": 0.22,
+   "^FTSE": 0.25,
    "^N225": 0.19,
    "GC=F": 1.0,
    "BTC-EUR": 0.14
@@ -368,7 +300,6 @@
   "BTC-EUR": {
    "WPEA.PA": 0.22,
    "DCAM.PA": 0.23,
-   "CW8.PA": 0.22,
    "^GSPC": 0.45,
    "^FCHI": 0.13,
    "^NDX": 0.46,
@@ -379,7 +310,9 @@
    "BTC-EUR": 1.0
   }
  },
- "missing": [],
+ "missing": [
+  "CW8.PA"
+ ],
  "verdict": "Aujourd'hui, la meilleure décision est de ne rien changer à ton plan régulier.",
  "disclaimer": "Outil d'aide à la décision, pas un conseil en investissement. Données Yahoo non officielles."
 }
